@@ -1,0 +1,12 @@
+kind = "api"
+previewPath = "/"
+title = "Car Parts Marketplace"
+version = "1.0.0"
+
+[[services]]
+localPort = 8000
+name = "Marketplace"
+paths = ["/"]
+
+[services.development]
+run = "cd marketplace && php artisan serve --host=0.0.0.0 --port=8000"
